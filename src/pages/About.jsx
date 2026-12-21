@@ -21,6 +21,13 @@ export default function About() {
 
       <OurStory />
 
+      {/* Company Registration */}
+      <div className="mx-auto max-w-7xl px-6 py-8 text-center">
+        <p className="text-sm text-gray-500">
+          Business Registration Number: <span className="font-semibold text-brand-gold">RC 7294434</span>
+        </p>
+      </div>
+
       <MissionVision />
 
       <WhyChoose />

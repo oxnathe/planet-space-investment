@@ -39,6 +39,11 @@ export default function SEO({
       addressLocality: "Lagos",
       addressCountry: "NG",
     },
+    identifier: {
+      "@type": "PropertyValue",
+      propertyID: "CAC Registration Number",
+      value: "RC 7294434",
+    },
     sameAs: [],
   };
 

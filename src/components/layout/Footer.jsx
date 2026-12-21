@@ -171,6 +171,9 @@ export default function Footer() {
             © {new Date().getFullYear()} Planet Space Investment. All rights reserved.
           </p>
 
+          <p className="text-brand-gold">
+            RC 7294434
+          </p>
           <Link
             to="/contact"
             onClick={() => handleNavigation("/contact")}
