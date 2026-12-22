@@ -1,10 +1,10 @@
+﻿
 import { motion } from "framer-motion";
 import { Linkedin } from "lucide-react";
 
 import ceoImage from "../../assets/ceo.jpeg";
 import cooImage from "../../assets/coo.webp";
 import legalImage from "../../assets/legal.jpeg";
-import sctImage from "../../assets/sct.jpeg";
 import wilxImage from "../../assets/wilx.jpeg";
 
 const leaders = [
@@ -18,7 +18,7 @@ const leaders = [
       "https://www.linkedin.com/in/emmanuelonwuka?utm_source=share_via&utm_content=profile&utm_medium=member_android",
   },
   {
-    name: "Precious Onyinyechi Ndukwe-Onwuka",
+    name: "Precious Onyinyechi Ndukwe",
     position: "Co-Founder / MD / COO",
     image: cooImage,
     imagePosition: "center 15%",
@@ -30,15 +30,9 @@ const leaders = [
 
 const teamMembers = [
   {
-    name: "𝗔𝗱𝗲𝗯𝗼𝘆𝗲 𝗢𝗹𝗮𝗷𝗶𝗱𝗲",
+    name: "ð—”ð—±ð—²ð—¯ð—¼ð˜†ð—² ð—¢ð—¹ð—®ð—·ð—¶ð—±ð—²",
     position: "Legal & Compliance",
     image: legalImage,
-    imagePosition: "center 15%",
-  },
-  {
-    name: "Tennate Blessing",
-    position: "Company Secretary",
-    image: sctImage,
     imagePosition: "center 15%",
   },
   {
@@ -243,7 +237,7 @@ export default function Leadership() {
 
         {/* ================= PROFESSIONAL TEAM ================= */}
 
-        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto">
+        <div className="flex flex-wrap justify-center gap-6 max-w-5xl mx-auto">
 
           {teamMembers.map((member, index) => (
             <motion.div
@@ -258,6 +252,8 @@ export default function Leadership() {
               whileHover={{ y: -6 }}
               className="
                 group
+                w-full
+                max-w-[324px]
                 rounded-3xl
                 overflow-hidden
                 border
