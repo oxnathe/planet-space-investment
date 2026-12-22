@@ -209,6 +209,14 @@ export default function Hero() {
               designed to inspire confidence and create lasting wealth.
             </motion.p>
 
+            <motion.p
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ delay: 1.05, duration: 0.7 }}
+              className="mt-5 text-sm font-semibold tracking-wide text-brand-gold"
+            >
+              CAC Registered: RC 7294434
+            </motion.p>
             {/* =====================================================
                 CTA BUTTONS
             ===================================================== */}
